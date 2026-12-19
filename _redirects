@@ -1,5 +1,7 @@
 /    /en    302!
 /en/posts/*    /en/post/:splat    301!
-/posts/*       /post/:splat       301!
+/posts/*       /en/post/:splat    301!
+/post/*        /en/post/:splat    301!
+/projects/*    /en/projects/:splat 301!
 /*/            /:splat            301
 /*             /en                200

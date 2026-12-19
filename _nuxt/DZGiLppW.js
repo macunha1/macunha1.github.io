@@ -1,0 +1,1 @@
+import{E as e,K as t,L as n,z as r}from"#entry";import{t as i}from"./DUdroqzA.js";var a={__name:`ProseH4`,props:{id:{type:String,default:void 0}},setup(a){return(o,s)=>(n(),e(i,{id:a.id,level:4},{default:t(()=>[r(o.$slots,`default`)]),_:3},8,[`id`]))}};export{a as default};

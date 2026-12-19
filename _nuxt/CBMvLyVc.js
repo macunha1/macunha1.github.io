@@ -1,0 +1,1 @@
+import{t as e}from"./DyqbQ_Lk.js";var t=async()=>e.strings.en_US;export{t as default};

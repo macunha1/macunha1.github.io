@@ -2,24 +2,43 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
-    <title>Redirecting — macunha.me</title>
-  </head>
-  <body>
-    <p>Redirecting to the canonical URL…</p>
+    <title>Page not found | macunha.me</title>
     <script>
       (() => {
-        const currentPath = window.location.pathname;
-        const canonicalPath = currentPath
+        const { pathname, search, hash } = window.location;
+        const path = pathname
           .replace(/^\/$/, "/en")
-          .replace(/^\/en\/posts(?=\/|$)/, "/en/post")
-          .replace(/^\/posts(?=\/|$)/, "/post")
-          .replace(/\/$/, "") || "/";
+          .replace(/^\/(?:en\/)?posts?(?=\/|$)/, "/en/post")
+          .replace(/^\/projects(?=\/|$)/, "/en/projects")
+          .replace(/\/+$/, "");
 
-        if (canonicalPath !== currentPath) {
-          window.location.replace(canonicalPath + window.location.search + window.location.hash);
+        if (path !== pathname && /^\/en(?:\/|$)/.test(path)) {
+          window.location.replace(path + search + hash);
         }
       })();
     </script>
+    <style>
+      body {
+        color-scheme: dark;
+        margin: 15vh auto;
+        max-width: 36rem;
+        padding: 1rem;
+        background: #111;
+        color: #eee;
+        font: 1rem/1.6 Inter, ui-sans-serif, system-ui, sans-serif;
+      }
+      a { color: #00ffbb; }
+      strong { color: #fd2d78; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <strong>macunha.me / 404</strong>
+      <h1>Page not found</h1>
+      <p>Check the address or browse the <a href="/en/post">posts</a> and <a href="/en/projects">projects</a>.</p>
+      <a href="/en">Back home</a>
+    </main>
   </body>
 </html>
