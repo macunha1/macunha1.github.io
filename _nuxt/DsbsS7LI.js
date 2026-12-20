@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e,t}from"./CDe14QT0.js";import{E as n,G as r,L as i,M as a,X as o}from"#entry";var s=a({__name:`[...slug]`,async setup(a){let s,c,l=([s,c]=r(()=>e(`posts`)),s=await s,c(),s);return(e,r)=>(i(),n(t,{entry:o(l),section:`posts`},null,8,[`entry`]))}});export{s as default};
