@@ -1,1 +1,0 @@
-import{L as e,O as t,z as n}from"#entry";import{i as r}from"./CcAg75n8.js";var i=Object.assign(r({},[[`render`,function(r,i){return e(),t(`td`,null,[n(r.$slots,`default`)])}]]),{__name:`ProseTd`});export{i as default};

@@ -1,1 +1,0 @@
-import{L as e,O as t}from"#entry";import{i as n}from"./CcAg75n8.js";var r=Object.assign(n({},[[`render`,function(n,r){return e(),t(`hr`)}]]),{__name:`ProseHr`});export{r as default};

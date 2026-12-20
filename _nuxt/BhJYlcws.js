@@ -1,0 +1,1 @@
+import{L as e,O as t,z as n}from"#entry";import{i as r}from"./CCxw08sk.js";var i=Object.assign(r({},[[`render`,function(r,i){return e(),t(`tr`,null,[n(r.$slots,`default`)])}]]),{__name:`ProseTr`});export{i as default};
